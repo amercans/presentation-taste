@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+examples/larkfield-water/source/examples-png/
+examples/larkfield-water/source/*.pdf
+examples/larkfield-water/source/*.txt
+~$*
