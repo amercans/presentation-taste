@@ -15,7 +15,7 @@ Look at the rendered slides as images. For each slide:
 - [ ] Same grid as its neighbours doing the same job?
 - [ ] Icons one style, one weight?
 
-For the whole deck:
+For the whole presentation:
 
 - [ ] Read only the headlines in order. Do they tell the story?
 - [ ] Count runs of three or more slides with the same form. Break them.

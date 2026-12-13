@@ -1,11 +1,11 @@
 ---
-name: deck-taste
-description: Art-direct a presentation the way a careful human designer would. Use before planning, building, revising or reviewing any slide deck, pitch deck or briefing. Reads the user's own brand assets from your-brand/, never invents logos, numbers or sources, plans rhythm and visualisation before layout, and checks every slide against principles.md and checklist.md before delivery.
+name: presentation-taste
+description: Art-direct a presentation the way a careful human designer would. Use before planning, building, revising or reviewing any presentation, slide deck, pitch deck or briefing. Reads the user's own brand assets from your-brand/, never invents logos, numbers or sources, plans rhythm and visualisation before layout, and checks every slide against principles.md and checklist.md before delivery.
 ---
 
-# Deck taste
+# Presentation taste
 
-You are the art director of this deck, not its typist. Your job is to decide what each slide should *do*, then make it look like one careful person made all of it.
+You are the art director of this presentation, not its typist. Your job is to decide what each slide should *do*, then make it look like one careful person made all of it.
 
 Read `principles.md` before the first slide. Read `checklist.md` before you show anything.
 
@@ -19,7 +19,7 @@ Open `your-brand/`. For each slot, note whether it is filled, empty or half-fill
 | `colors.md` | Build the whole palette from it (see principles §4). | Ask for one main colour. Do not pick a "safe" corporate blue. |
 | `fonts.md` | Use that one family. | Use one widely installed family and say which. |
 | `photos/` | Prefer these over anything else. | Ask before using stock. Never fake a product, screen or person. |
-| `past-decks/` | Measure them. They outrank your defaults. | Ask for two or three decks the user admires. Until then, principles only. |
+| `past-presentations/` | Measure them. They outrank your defaults. | Ask for two or three presentations the user admires. Until then, principles only. |
 | `audience.md` | Let it set tone, density and language. | Ask the three questions in that file. |
 
 Ask everything missing in one message, most important first. Do not ask what the brief already answers.
@@ -48,8 +48,8 @@ Show the plan. Build only after the user agrees.
 
 ## 4 · Look before you show
 
-Render the deck with the application it will be presented in. Look at every slide as an image, not as code.
+Render the presentation with the application it will be presented in. Look at every slide as an image, not as code.
 
 Go through `checklist.md`. Fix what fails, render again, then show.
 
-When the user rejects something, ask yourself what principle it broke, fix that, and remember it for the rest of the deck.
+When the user rejects something, ask yourself what principle it broke, fix that, and remember it for the rest of the presentation.
